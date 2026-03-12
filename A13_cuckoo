@@ -1,0 +1,1240 @@
+dataset name: /home/fangzhou/tmp/enwiki-20251001-all-titles
+dataset size: 39201619
+PAPI Result: 8395253, 8090823, 147062, 6318808, 
+Art: 39201616, cost time = 3.36103, cycle/op = 180
+PAPI Result: 8759105, 8507323, 119303, 4854893, 
+cost time = 5.3671, cycle/op = 287
+PAPI Result: 4048657, 3764096, 165151, 1929425, 
+1: 110 0KiB
+2: 5695 12KiB
+3: 103786 192KiB
+4: 558393 1536KiB
+5: 1211701 3072KiB
+6: 1968277 3072KiB
+7: 2542884 6144KiB
+8: 3017442 6144KiB
+9: 3554466 6144KiB
+10: 3919048 6144KiB
+11: 3750766 6144KiB
+12: 3092770 6144KiB
+13: 2144754 6144KiB
+14: 1348361 3072KiB
+15: 775905 1536KiB
+HT Length: 0, HT size:1
+HT Length: 1, HT size:109
+HT Length: 2, HT size:5545
+HT Length: 3, HT size:97130
+HT Length: 4, HT size:472974
+HT Length: 5, HT size:885594
+HT Length: 6, HT size:1279930
+HT Length: 7, HT size:1485266
+HT Length: 8, HT size:1611225
+HT Length: 9, HT size:1726709
+HT Length: 10, HT size:1978312
+HT Length: 11, HT size:2244981
+HT Length: 12, HT size:2032578
+HT Length: 13, HT size:1356579
+HT Length: 14, HT size:890535
+HT Length: 15, HT size:775905
+Root: 10
+cost time = 2.36711, cycle/op = 126
+PAPI Result: 45431721, 7069532, 20546823, 3133194, 
+BF Trie String: 102451 , 102451, 39201616, cost time = 7.94949, cycle/op = 425
+PAPI Result: 282992520, 56877100, 127420576, 40543484, 
+BF Trie String: 102451 , 102451, 39201616, cost time = 8.03084, cycle/op = 430
+PAPI Result: 282848131, 60854817, 125495841, 42641959, 
+BF Trie String: 102451 , 102451, 39201616, cost time = 7.93928, cycle/op = 425
+PAPI Result: 282826639, 56224990, 128220872, 40186750, 
+cost time = 5.35012, cycle/op = 286
+PAPI Result: 4079439, 3688487, 227377, 1909293, 
+1: 110 0KiB
+2: 5695 12KiB
+3: 103786 192KiB
+4: 558393 1536KiB
+5: 1211701 3072KiB
+6: 1968277 3072KiB
+7: 2542884 6144KiB
+8: 3017442 6144KiB
+9: 3554466 6144KiB
+10: 3919048 6144KiB
+11: 3750766 6144KiB
+12: 3092770 6144KiB
+13: 2144754 6144KiB
+14: 1348361 3072KiB
+15: 775905 1536KiB
+HT Length: 0, HT size:1
+HT Length: 1, HT size:109
+HT Length: 2, HT size:5545
+HT Length: 3, HT size:97130
+HT Length: 4, HT size:472974
+HT Length: 5, HT size:885594
+HT Length: 6, HT size:1279930
+HT Length: 7, HT size:1485266
+HT Length: 8, HT size:1611225
+HT Length: 9, HT size:1726709
+HT Length: 10, HT size:1978312
+HT Length: 11, HT size:2244981
+HT Length: 12, HT size:2032578
+HT Length: 13, HT size:1356579
+HT Length: 14, HT size:890535
+HT Length: 15, HT size:775905
+Root: 10
+cost time = 2.35935, cycle/op = 126
+PAPI Result: 44723571, 6896636, 20212376, 3041651, 
+Stat BF Trie Batched String: 203, 37, 0, 2
+BF Trie Batched String: 89804 , 89804, 39200768, cost time = 4.64658, cycle/op = 248
+PAPI Result: 41796762, 23010482, 14881565, 19811773, 
+Stat BF Trie Batched String: 200, 36, 0, 2
+BF Trie Batched String: 89804 , 89804, 39200768, cost time = 4.58666, cycle/op = 245
+PAPI Result: 41790276, 22886412, 14993609, 19688238, 
+Stat BF Trie Batched String: 202, 37, 0, 2
+BF Trie Batched String: 89804 , 89804, 39200768, cost time = 4.6275, cycle/op = 247
+PAPI Result: 41798235, 22875659, 14999211, 19692250, 
+dataset name: /home/fangzhou/tmp/dblp.xml
+dataset size: 7766038
+cost time = 5.98523, cycle/op = 1618
+PAPI Result: 77800322, 26059318, 30477369, 16793997, 
+1: 89 0KiB
+2: 3556 6KiB
+3: 29272 48KiB
+4: 87553 192KiB
+5: 120869 192KiB
+6: 158935 384KiB
+7: 201868 384KiB
+8: 248559 384KiB
+9: 302178 768KiB
+10: 365550 768KiB
+11: 437057 768KiB
+12: 510949 1536KiB
+13: 583584 1536KiB
+14: 645563 1536KiB
+15: 688654 1536KiB
+16: 721026 1536KiB
+17: 740379 1536KiB
+18: 740084 1536KiB
+19: 726741 1536KiB
+20: 705440 1536KiB
+21: 676910 1536KiB
+22: 643216 1536KiB
+23: 606763 1536KiB
+24: 570680 1536KiB
+25: 534275 1536KiB
+26: 498484 768KiB
+27: 461270 768KiB
+28: 425756 768KiB
+29: 392337 768KiB
+30: 360237 768KiB
+31: 329113 768KiB
+32: 300804 768KiB
+33: 274748 768KiB
+34: 251768 768KiB
+35: 229780 384KiB
+36: 210599 384KiB
+37: 193208 384KiB
+38: 177383 384KiB
+39: 163309 384KiB
+40: 150401 384KiB
+41: 138771 384KiB
+42: 128264 384KiB
+43: 118735 192KiB
+44: 110146 192KiB
+45: 102398 192KiB
+46: 95239 192KiB
+47: 88875 192KiB
+48: 83101 192KiB
+49: 77874 192KiB
+50: 73245 192KiB
+51: 68933 192KiB
+52: 64941 192KiB
+53: 61405 96KiB
+54: 57877 96KiB
+55: 54555 96KiB
+56: 51566 96KiB
+57: 48613 96KiB
+58: 45953 96KiB
+59: 43438 96KiB
+60: 41067 96KiB
+61: 38715 96KiB
+62: 36602 96KiB
+63: 34659 96KiB
+64: 32767 96KiB
+65: 30930 48KiB
+66: 29244 48KiB
+67: 27646 48KiB
+68: 26151 48KiB
+69: 24768 48KiB
+70: 23465 48KiB
+71: 22191 48KiB
+72: 21046 48KiB
+73: 19902 48KiB
+74: 18804 48KiB
+75: 17754 48KiB
+76: 16813 48KiB
+77: 15904 48KiB
+78: 15032 24KiB
+79: 14270 24KiB
+80: 13518 24KiB
+81: 12765 24KiB
+82: 12042 24KiB
+83: 11404 24KiB
+84: 10772 24KiB
+85: 10169 24KiB
+86: 9596 24KiB
+87: 9069 24KiB
+88: 8586 24KiB
+89: 8138 24KiB
+90: 7742 12KiB
+91: 7358 12KiB
+92: 6981 12KiB
+93: 6633 12KiB
+94: 6321 12KiB
+95: 6006 12KiB
+96: 5709 12KiB
+97: 5460 12KiB
+98: 5195 12KiB
+99: 4961 12KiB
+100: 4719 12KiB
+101: 4500 12KiB
+102: 4317 12KiB
+103: 4109 12KiB
+104: 3961 12KiB
+105: 3776 6KiB
+106: 3626 6KiB
+107: 3484 6KiB
+108: 3323 6KiB
+109: 3198 6KiB
+110: 3080 6KiB
+111: 2967 6KiB
+112: 2860 6KiB
+113: 2768 6KiB
+114: 2673 6KiB
+115: 2573 6KiB
+116: 2499 6KiB
+117: 2422 6KiB
+118: 2362 6KiB
+119: 2278 6KiB
+120: 2223 6KiB
+121: 2157 6KiB
+122: 2069 6KiB
+123: 2003 6KiB
+124: 1951 3KiB
+125: 1892 3KiB
+126: 1833 3KiB
+127: 1791 3KiB
+128: 1742 3KiB
+129: 1693 3KiB
+130: 1662 3KiB
+131: 1612 3KiB
+132: 1572 3KiB
+133: 1517 3KiB
+134: 1462 3KiB
+135: 1404 3KiB
+136: 1369 3KiB
+137: 1326 3KiB
+138: 1296 3KiB
+139: 1250 3KiB
+140: 1201 3KiB
+141: 1152 3KiB
+142: 1114 3KiB
+143: 1063 3KiB
+144: 1038 3KiB
+145: 985 3KiB
+146: 950 1KiB
+147: 909 1KiB
+148: 880 1KiB
+149: 850 1KiB
+150: 822 1KiB
+151: 789 1KiB
+152: 757 1KiB
+153: 729 1KiB
+154: 696 1KiB
+155: 674 1KiB
+156: 651 1KiB
+157: 624 1KiB
+158: 600 1KiB
+159: 582 1KiB
+160: 562 1KiB
+161: 538 1KiB
+162: 525 1KiB
+163: 508 1KiB
+164: 492 1KiB
+165: 471 0KiB
+166: 458 0KiB
+167: 436 0KiB
+168: 419 0KiB
+169: 410 0KiB
+170: 403 0KiB
+171: 389 0KiB
+172: 375 0KiB
+173: 362 0KiB
+174: 349 0KiB
+175: 337 0KiB
+176: 321 0KiB
+177: 312 0KiB
+178: 304 0KiB
+179: 291 0KiB
+180: 273 0KiB
+181: 265 0KiB
+182: 255 0KiB
+183: 247 0KiB
+184: 243 0KiB
+185: 237 0KiB
+186: 228 0KiB
+187: 223 0KiB
+188: 219 0KiB
+189: 210 0KiB
+190: 199 0KiB
+191: 199 0KiB
+192: 192 0KiB
+193: 185 0KiB
+194: 178 0KiB
+195: 173 0KiB
+196: 168 0KiB
+197: 161 0KiB
+198: 153 0KiB
+199: 147 0KiB
+200: 143 0KiB
+201: 134 0KiB
+202: 129 0KiB
+203: 121 0KiB
+204: 120 0KiB
+205: 119 0KiB
+206: 117 0KiB
+207: 110 0KiB
+208: 103 0KiB
+209: 97 0KiB
+210: 93 0KiB
+211: 87 0KiB
+212: 82 0KiB
+213: 76 0KiB
+214: 75 0KiB
+215: 70 0KiB
+216: 64 0KiB
+217: 56 0KiB
+218: 52 0KiB
+219: 48 0KiB
+220: 47 0KiB
+221: 44 0KiB
+222: 39 0KiB
+223: 35 0KiB
+224: 34 0KiB
+225: 32 0KiB
+226: 32 0KiB
+227: 29 0KiB
+228: 24 0KiB
+229: 23 0KiB
+230: 19 0KiB
+231: 19 0KiB
+232: 16 0KiB
+233: 16 0KiB
+234: 16 0KiB
+235: 16 0KiB
+236: 15 0KiB
+237: 14 0KiB
+238: 13 0KiB
+239: 12 0KiB
+240: 12 0KiB
+241: 10 0KiB
+242: 9 0KiB
+243: 8 0KiB
+244: 7 0KiB
+245: 6 0KiB
+246: 5 0KiB
+247: 5 0KiB
+248: 5 0KiB
+249: 2 0KiB
+HT Length: 0, HT size:1
+HT Length: 1, HT size:89
+HT Length: 2, HT size:3328
+HT Length: 3, HT size:25187
+HT Length: 4, HT size:60765
+HT Length: 5, HT size:61901
+HT Length: 6, HT size:73894
+HT Length: 7, HT size:85257
+HT Length: 8, HT size:96479
+HT Length: 9, HT size:110497
+HT Length: 10, HT size:129367
+HT Length: 11, HT size:150879
+HT Length: 12, HT size:169724
+HT Length: 13, HT size:186304
+HT Length: 14, HT size:195407
+HT Length: 15, HT size:194742
+HT Length: 16, HT size:196225
+HT Length: 17, HT size:192658
+HT Length: 18, HT size:181599
+HT Length: 19, HT size:170569
+HT Length: 20, HT size:159485
+HT Length: 21, HT size:147842
+HT Length: 22, HT size:135913
+HT Length: 23, HT size:125834
+HT Length: 24, HT size:116808
+HT Length: 25, HT size:107518
+HT Length: 26, HT size:98226
+HT Length: 27, HT size:87728
+HT Length: 28, HT size:78590
+HT Length: 29, HT size:70067
+HT Length: 30, HT size:61799
+HT Length: 31, HT size:53761
+HT Length: 32, HT size:47013
+HT Length: 33, HT size:40709
+HT Length: 34, HT size:36225
+HT Length: 35, HT size:31346
+HT Length: 36, HT size:27537
+HT Length: 37, HT size:24396
+HT Length: 38, HT size:21506
+HT Length: 39, HT size:18850
+HT Length: 40, HT size:16574
+HT Length: 41, HT size:14367
+HT Length: 42, HT size:12753
+HT Length: 43, HT size:11261
+HT Length: 44, HT size:9942
+HT Length: 45, HT size:8932
+HT Length: 46, HT size:7918
+HT Length: 47, HT size:7075
+HT Length: 48, HT size:6328
+HT Length: 49, HT size:5690
+HT Length: 50, HT size:5322
+HT Length: 51, HT size:4956
+HT Length: 52, HT size:4624
+HT Length: 53, HT size:4329
+HT Length: 54, HT size:3898
+HT Length: 55, HT size:3493
+HT Length: 56, HT size:3373
+HT Length: 57, HT size:3001
+HT Length: 58, HT size:2860
+HT Length: 59, HT size:2680
+HT Length: 60, HT size:2607
+HT Length: 61, HT size:2348
+HT Length: 62, HT size:2122
+HT Length: 63, HT size:2071
+HT Length: 64, HT size:2006
+HT Length: 65, HT size:1828
+HT Length: 66, HT size:1707
+HT Length: 67, HT size:1607
+HT Length: 68, HT size:1467
+HT Length: 69, HT size:1411
+HT Length: 70, HT size:1392
+HT Length: 71, HT size:1269
+HT Length: 72, HT size:1229
+HT Length: 73, HT size:1188
+HT Length: 74, HT size:1118
+HT Length: 75, HT size:1014
+HT Length: 76, HT size:971
+HT Length: 77, HT size:930
+HT Length: 78, HT size:812
+HT Length: 79, HT size:799
+HT Length: 80, HT size:808
+HT Length: 81, HT size:757
+HT Length: 82, HT size:675
+HT Length: 83, HT size:671
+HT Length: 84, HT size:636
+HT Length: 85, HT size:609
+HT Length: 86, HT size:566
+HT Length: 87, HT size:518
+HT Length: 88, HT size:475
+HT Length: 89, HT size:422
+HT Length: 90, HT size:415
+HT Length: 91, HT size:404
+HT Length: 92, HT size:371
+HT Length: 93, HT size:335
+HT Length: 94, HT size:351
+HT Length: 95, HT size:319
+HT Length: 96, HT size:266
+HT Length: 97, HT size:291
+HT Length: 98, HT size:252
+HT Length: 99, HT size:258
+HT Length: 100, HT size:229
+HT Length: 101, HT size:195
+HT Length: 102, HT size:218
+HT Length: 103, HT size:162
+HT Length: 104, HT size:196
+HT Length: 105, HT size:167
+HT Length: 106, HT size:152
+HT Length: 107, HT size:168
+HT Length: 108, HT size:133
+HT Length: 109, HT size:129
+HT Length: 110, HT size:125
+HT Length: 111, HT size:114
+HT Length: 112, HT size:96
+HT Length: 113, HT size:109
+HT Length: 114, HT size:113
+HT Length: 115, HT size:91
+HT Length: 116, HT size:91
+HT Length: 117, HT size:73
+HT Length: 118, HT size:108
+HT Length: 119, HT size:84
+HT Length: 120, HT size:97
+HT Length: 121, HT size:112
+HT Length: 122, HT size:83
+HT Length: 123, HT size:66
+HT Length: 124, HT size:70
+HT Length: 125, HT size:69
+HT Length: 126, HT size:46
+HT Length: 127, HT size:56
+HT Length: 128, HT size:56
+HT Length: 129, HT size:51
+HT Length: 130, HT size:63
+HT Length: 131, HT size:57
+HT Length: 132, HT size:69
+HT Length: 133, HT size:78
+HT Length: 134, HT size:73
+HT Length: 135, HT size:53
+HT Length: 136, HT size:59
+HT Length: 137, HT size:58
+HT Length: 138, HT size:73
+HT Length: 139, HT size:64
+HT Length: 140, HT size:62
+HT Length: 141, HT size:53
+HT Length: 142, HT size:59
+HT Length: 143, HT size:38
+HT Length: 144, HT size:70
+HT Length: 145, HT size:53
+HT Length: 146, HT size:51
+HT Length: 147, HT size:37
+HT Length: 148, HT size:37
+HT Length: 149, HT size:40
+HT Length: 150, HT size:48
+HT Length: 151, HT size:45
+HT Length: 152, HT size:42
+HT Length: 153, HT size:40
+HT Length: 154, HT size:34
+HT Length: 155, HT size:39
+HT Length: 156, HT size:43
+HT Length: 157, HT size:29
+HT Length: 158, HT size:28
+HT Length: 159, HT size:28
+HT Length: 160, HT size:28
+HT Length: 161, HT size:17
+HT Length: 162, HT size:27
+HT Length: 163, HT size:26
+HT Length: 164, HT size:30
+HT Length: 165, HT size:28
+HT Length: 166, HT size:26
+HT Length: 167, HT size:19
+HT Length: 168, HT size:13
+HT Length: 169, HT size:16
+HT Length: 170, HT size:21
+HT Length: 171, HT size:16
+HT Length: 172, HT size:15
+HT Length: 173, HT size:15
+HT Length: 174, HT size:13
+HT Length: 175, HT size:17
+HT Length: 176, HT size:14
+HT Length: 177, HT size:17
+HT Length: 178, HT size:22
+HT Length: 179, HT size:20
+HT Length: 180, HT size:10
+HT Length: 181, HT size:14
+HT Length: 182, HT size:10
+HT Length: 183, HT size:7
+HT Length: 184, HT size:11
+HT Length: 185, HT size:13
+HT Length: 186, HT size:11
+HT Length: 187, HT size:12
+HT Length: 188, HT size:16
+HT Length: 189, HT size:11
+HT Length: 190, HT size:4
+HT Length: 191, HT size:11
+HT Length: 192, HT size:9
+HT Length: 193, HT size:11
+HT Length: 194, HT size:6
+HT Length: 195, HT size:10
+HT Length: 196, HT size:11
+HT Length: 197, HT size:12
+HT Length: 198, HT size:11
+HT Length: 199, HT size:9
+HT Length: 200, HT size:12
+HT Length: 201, HT size:7
+HT Length: 202, HT size:8
+HT Length: 203, HT size:1
+HT Length: 204, HT size:3
+HT Length: 205, HT size:4
+HT Length: 206, HT size:11
+HT Length: 207, HT size:10
+HT Length: 208, HT size:8
+HT Length: 209, HT size:4
+HT Length: 210, HT size:6
+HT Length: 211, HT size:7
+HT Length: 212, HT size:8
+HT Length: 213, HT size:3
+HT Length: 214, HT size:5
+HT Length: 215, HT size:6
+HT Length: 216, HT size:9
+HT Length: 217, HT size:5
+HT Length: 218, HT size:4
+HT Length: 219, HT size:1
+HT Length: 220, HT size:4
+HT Length: 221, HT size:5
+HT Length: 222, HT size:6
+HT Length: 223, HT size:2
+HT Length: 224, HT size:2
+HT Length: 226, HT size:3
+HT Length: 227, HT size:5
+HT Length: 228, HT size:1
+HT Length: 229, HT size:4
+HT Length: 230, HT size:1
+HT Length: 231, HT size:3
+HT Length: 235, HT size:1
+HT Length: 236, HT size:1
+HT Length: 237, HT size:1
+HT Length: 238, HT size:1
+HT Length: 240, HT size:2
+HT Length: 241, HT size:1
+HT Length: 242, HT size:1
+HT Length: 243, HT size:1
+HT Length: 244, HT size:1
+HT Length: 245, HT size:1
+HT Length: 247, HT size:1
+HT Length: 248, HT size:3
+HT Length: 249, HT size:2
+Root: 18
+cost time = 1.21444, cycle/op = 328
+PAPI Result: 7865862, 6526776, 704702, 3640323, 
+Stat BF Trie Batched String: 323, 103, 0, 15
+BF Trie Batched String: 38670 , 38670, 7766016, cost time = 1.72103, cycle/op = 465
+PAPI Result: 32394395, 22849277, 8146816, 17386862, 
+Stat BF Trie Batched String: 317, 103, 0, 15
+BF Trie Batched String: 38670 , 38670, 7766016, cost time = 1.70046, cycle/op = 459
+PAPI Result: 32409677, 22775766, 8219833, 17289963, 
+Stat BF Trie Batched String: 316, 103, 0, 15
+BF Trie Batched String: 38670 , 38670, 7766016, cost time = 1.69561, cycle/op = 458
+PAPI Result: 32420258, 22763752, 8242626, 17263916, 
+cost time = 5.4826, cycle/op = 1482
+PAPI Result: 72968105, 18849206, 32524202, 10299177, 
+Batched ART: 7766016, cost time = 2.97323, cycle/op = 803
+PAPI Result: 54594173, 26147342, 18408995, 16779795, 
+Hot Build: cost time = 5.93314, cycle/op = 1604
+PAPI Result: 41977729, 26508174, 11192404, 19883280, 
+Hot: 7766032, cost time = 2.74185, cycle/op = 741
+PAPI Result: 20224456, 11337295, 5133359, 2961851, 
+Hot: 7766032, cost time = 2.76585, cycle/op = 747
+PAPI Result: 20304397, 11538435, 5035224, 3080751, 
+Hot: 7766032, cost time = 2.73671, cycle/op = 740
+PAPI Result: 20247018, 11402071, 5090331, 3020093, 
+PAPI Result: 73407416, 18866602, 31919037, 9471944, 
+Art: 7766032, cost time = 5.37486, cycle/op = 1453
+PAPI Result: 85386329, 30386983, 34452956, 16302957, 
+cost time = 6.61286, cycle/op = 1788
+PAPI Result: 91283312, 18151677, 35384674, 11123902, 
+1: 89 0KiB
+2: 3556 6KiB
+3: 29272 48KiB
+4: 87553 192KiB
+5: 120869 192KiB
+6: 158935 384KiB
+7: 201868 384KiB
+8: 248559 384KiB
+9: 302178 768KiB
+10: 365550 768KiB
+11: 437057 768KiB
+12: 510949 1536KiB
+13: 583584 1536KiB
+14: 645563 1536KiB
+15: 688654 1536KiB
+16: 721026 1536KiB
+17: 740379 1536KiB
+18: 740084 1536KiB
+19: 726741 1536KiB
+20: 705440 1536KiB
+21: 676910 1536KiB
+22: 643216 1536KiB
+23: 606763 1536KiB
+24: 570680 1536KiB
+25: 534275 1536KiB
+26: 498484 768KiB
+27: 461270 768KiB
+28: 425756 768KiB
+29: 392337 768KiB
+30: 360237 768KiB
+31: 329113 768KiB
+32: 300804 768KiB
+33: 274748 768KiB
+34: 251768 768KiB
+35: 229780 384KiB
+36: 210599 384KiB
+37: 193208 384KiB
+38: 177383 384KiB
+39: 163309 384KiB
+40: 150401 384KiB
+41: 138771 384KiB
+42: 128264 384KiB
+43: 118735 192KiB
+44: 110146 192KiB
+45: 102398 192KiB
+46: 95239 192KiB
+47: 88875 192KiB
+48: 83101 192KiB
+49: 77874 192KiB
+50: 73245 192KiB
+51: 68933 192KiB
+52: 64941 192KiB
+53: 61405 96KiB
+54: 57877 96KiB
+55: 54555 96KiB
+56: 51566 96KiB
+57: 48613 96KiB
+58: 45953 96KiB
+59: 43438 96KiB
+60: 41067 96KiB
+61: 38715 96KiB
+62: 36602 96KiB
+63: 34659 96KiB
+64: 32767 96KiB
+65: 30930 48KiB
+66: 29244 48KiB
+67: 27646 48KiB
+68: 26151 48KiB
+69: 24768 48KiB
+70: 23465 48KiB
+71: 22191 48KiB
+72: 21046 48KiB
+73: 19902 48KiB
+74: 18804 48KiB
+75: 17754 48KiB
+76: 16813 48KiB
+77: 15904 48KiB
+78: 15032 24KiB
+79: 14270 24KiB
+80: 13518 24KiB
+81: 12765 24KiB
+82: 12042 24KiB
+83: 11404 24KiB
+84: 10772 24KiB
+85: 10169 24KiB
+86: 9596 24KiB
+87: 9069 24KiB
+88: 8586 24KiB
+89: 8138 24KiB
+90: 7742 12KiB
+91: 7358 12KiB
+92: 6981 12KiB
+93: 6633 12KiB
+94: 6321 12KiB
+95: 6006 12KiB
+96: 5709 12KiB
+97: 5460 12KiB
+98: 5195 12KiB
+99: 4961 12KiB
+100: 4719 12KiB
+101: 4500 12KiB
+102: 4317 12KiB
+103: 4109 12KiB
+104: 3961 12KiB
+105: 3776 6KiB
+106: 3626 6KiB
+107: 3484 6KiB
+108: 3323 6KiB
+109: 3198 6KiB
+110: 3080 6KiB
+111: 2967 6KiB
+112: 2860 6KiB
+113: 2768 6KiB
+114: 2673 6KiB
+115: 2573 6KiB
+116: 2499 6KiB
+117: 2422 6KiB
+118: 2362 6KiB
+119: 2278 6KiB
+120: 2223 6KiB
+121: 2157 6KiB
+122: 2069 6KiB
+123: 2003 6KiB
+124: 1951 3KiB
+125: 1892 3KiB
+126: 1833 3KiB
+127: 1791 3KiB
+128: 1742 3KiB
+129: 1693 3KiB
+130: 1662 3KiB
+131: 1612 3KiB
+132: 1572 3KiB
+133: 1517 3KiB
+134: 1462 3KiB
+135: 1404 3KiB
+136: 1369 3KiB
+137: 1326 3KiB
+138: 1296 3KiB
+139: 1250 3KiB
+140: 1201 3KiB
+141: 1152 3KiB
+142: 1114 3KiB
+143: 1063 3KiB
+144: 1038 3KiB
+145: 985 3KiB
+146: 950 1KiB
+147: 909 1KiB
+148: 880 1KiB
+149: 850 1KiB
+150: 822 1KiB
+151: 789 1KiB
+152: 757 1KiB
+153: 729 1KiB
+154: 696 1KiB
+155: 674 1KiB
+156: 651 1KiB
+157: 624 1KiB
+158: 600 1KiB
+159: 582 1KiB
+160: 562 1KiB
+161: 538 1KiB
+162: 525 1KiB
+163: 508 1KiB
+164: 492 1KiB
+165: 471 0KiB
+166: 458 0KiB
+167: 436 0KiB
+168: 419 0KiB
+169: 410 0KiB
+170: 403 0KiB
+171: 389 0KiB
+172: 375 0KiB
+173: 362 0KiB
+174: 349 0KiB
+175: 337 0KiB
+176: 321 0KiB
+177: 312 0KiB
+178: 304 0KiB
+179: 291 0KiB
+180: 273 0KiB
+181: 265 0KiB
+182: 255 0KiB
+183: 247 0KiB
+184: 243 0KiB
+185: 237 0KiB
+186: 228 0KiB
+187: 223 0KiB
+188: 219 0KiB
+189: 210 0KiB
+190: 199 0KiB
+191: 199 0KiB
+192: 192 0KiB
+193: 185 0KiB
+194: 178 0KiB
+195: 173 0KiB
+196: 168 0KiB
+197: 161 0KiB
+198: 153 0KiB
+199: 147 0KiB
+200: 143 0KiB
+201: 134 0KiB
+202: 129 0KiB
+203: 121 0KiB
+204: 120 0KiB
+205: 119 0KiB
+206: 117 0KiB
+207: 110 0KiB
+208: 103 0KiB
+209: 97 0KiB
+210: 93 0KiB
+211: 87 0KiB
+212: 82 0KiB
+213: 76 0KiB
+214: 75 0KiB
+215: 70 0KiB
+216: 64 0KiB
+217: 56 0KiB
+218: 52 0KiB
+219: 48 0KiB
+220: 47 0KiB
+221: 44 0KiB
+222: 39 0KiB
+223: 35 0KiB
+224: 34 0KiB
+225: 32 0KiB
+226: 32 0KiB
+227: 29 0KiB
+228: 24 0KiB
+229: 23 0KiB
+230: 19 0KiB
+231: 19 0KiB
+232: 16 0KiB
+233: 16 0KiB
+234: 16 0KiB
+235: 16 0KiB
+236: 15 0KiB
+237: 14 0KiB
+238: 13 0KiB
+239: 12 0KiB
+240: 12 0KiB
+241: 10 0KiB
+242: 9 0KiB
+243: 8 0KiB
+244: 7 0KiB
+245: 6 0KiB
+246: 5 0KiB
+247: 5 0KiB
+248: 5 0KiB
+249: 2 0KiB
+HT Length: 0, HT size:1
+HT Length: 1, HT size:89
+HT Length: 2, HT size:3328
+HT Length: 3, HT size:25187
+HT Length: 4, HT size:60765
+HT Length: 5, HT size:61901
+HT Length: 6, HT size:73894
+HT Length: 7, HT size:85257
+HT Length: 8, HT size:96479
+HT Length: 9, HT size:110497
+HT Length: 10, HT size:129367
+HT Length: 11, HT size:150879
+HT Length: 12, HT size:169724
+HT Length: 13, HT size:186304
+HT Length: 14, HT size:195407
+HT Length: 15, HT size:194742
+HT Length: 16, HT size:196225
+HT Length: 17, HT size:192658
+HT Length: 18, HT size:181599
+HT Length: 19, HT size:170569
+HT Length: 20, HT size:159485
+HT Length: 21, HT size:147842
+HT Length: 22, HT size:135913
+HT Length: 23, HT size:125834
+HT Length: 24, HT size:116808
+HT Length: 25, HT size:107518
+HT Length: 26, HT size:98226
+HT Length: 27, HT size:87728
+HT Length: 28, HT size:78590
+HT Length: 29, HT size:70067
+HT Length: 30, HT size:61799
+HT Length: 31, HT size:53761
+HT Length: 32, HT size:47013
+HT Length: 33, HT size:40709
+HT Length: 34, HT size:36225
+HT Length: 35, HT size:31346
+HT Length: 36, HT size:27537
+HT Length: 37, HT size:24396
+HT Length: 38, HT size:21506
+HT Length: 39, HT size:18850
+HT Length: 40, HT size:16574
+HT Length: 41, HT size:14367
+HT Length: 42, HT size:12753
+HT Length: 43, HT size:11261
+HT Length: 44, HT size:9942
+HT Length: 45, HT size:8932
+HT Length: 46, HT size:7918
+HT Length: 47, HT size:7075
+HT Length: 48, HT size:6328
+HT Length: 49, HT size:5690
+HT Length: 50, HT size:5322
+HT Length: 51, HT size:4956
+HT Length: 52, HT size:4624
+HT Length: 53, HT size:4329
+HT Length: 54, HT size:3898
+HT Length: 55, HT size:3493
+HT Length: 56, HT size:3373
+HT Length: 57, HT size:3001
+HT Length: 58, HT size:2860
+HT Length: 59, HT size:2680
+HT Length: 60, HT size:2607
+HT Length: 61, HT size:2348
+HT Length: 62, HT size:2122
+HT Length: 63, HT size:2071
+HT Length: 64, HT size:2006
+HT Length: 65, HT size:1828
+HT Length: 66, HT size:1707
+HT Length: 67, HT size:1607
+HT Length: 68, HT size:1467
+HT Length: 69, HT size:1411
+HT Length: 70, HT size:1392
+HT Length: 71, HT size:1269
+HT Length: 72, HT size:1229
+HT Length: 73, HT size:1188
+HT Length: 74, HT size:1118
+HT Length: 75, HT size:1014
+HT Length: 76, HT size:971
+HT Length: 77, HT size:930
+HT Length: 78, HT size:812
+HT Length: 79, HT size:799
+HT Length: 80, HT size:808
+HT Length: 81, HT size:757
+HT Length: 82, HT size:675
+HT Length: 83, HT size:671
+HT Length: 84, HT size:636
+HT Length: 85, HT size:609
+HT Length: 86, HT size:566
+HT Length: 87, HT size:518
+HT Length: 88, HT size:475
+HT Length: 89, HT size:422
+HT Length: 90, HT size:415
+HT Length: 91, HT size:404
+HT Length: 92, HT size:371
+HT Length: 93, HT size:335
+HT Length: 94, HT size:351
+HT Length: 95, HT size:319
+HT Length: 96, HT size:266
+HT Length: 97, HT size:291
+HT Length: 98, HT size:252
+HT Length: 99, HT size:258
+HT Length: 100, HT size:229
+HT Length: 101, HT size:195
+HT Length: 102, HT size:218
+HT Length: 103, HT size:162
+HT Length: 104, HT size:196
+HT Length: 105, HT size:167
+HT Length: 106, HT size:152
+HT Length: 107, HT size:168
+HT Length: 108, HT size:133
+HT Length: 109, HT size:129
+HT Length: 110, HT size:125
+HT Length: 111, HT size:114
+HT Length: 112, HT size:96
+HT Length: 113, HT size:109
+HT Length: 114, HT size:113
+HT Length: 115, HT size:91
+HT Length: 116, HT size:91
+HT Length: 117, HT size:73
+HT Length: 118, HT size:108
+HT Length: 119, HT size:84
+HT Length: 120, HT size:97
+HT Length: 121, HT size:112
+HT Length: 122, HT size:83
+HT Length: 123, HT size:66
+HT Length: 124, HT size:70
+HT Length: 125, HT size:69
+HT Length: 126, HT size:46
+HT Length: 127, HT size:56
+HT Length: 128, HT size:56
+HT Length: 129, HT size:51
+HT Length: 130, HT size:63
+HT Length: 131, HT size:57
+HT Length: 132, HT size:69
+HT Length: 133, HT size:78
+HT Length: 134, HT size:73
+HT Length: 135, HT size:53
+HT Length: 136, HT size:59
+HT Length: 137, HT size:58
+HT Length: 138, HT size:73
+HT Length: 139, HT size:64
+HT Length: 140, HT size:62
+HT Length: 141, HT size:53
+HT Length: 142, HT size:59
+HT Length: 143, HT size:38
+HT Length: 144, HT size:70
+HT Length: 145, HT size:53
+HT Length: 146, HT size:51
+HT Length: 147, HT size:37
+HT Length: 148, HT size:37
+HT Length: 149, HT size:40
+HT Length: 150, HT size:48
+HT Length: 151, HT size:45
+HT Length: 152, HT size:42
+HT Length: 153, HT size:40
+HT Length: 154, HT size:34
+HT Length: 155, HT size:39
+HT Length: 156, HT size:43
+HT Length: 157, HT size:29
+HT Length: 158, HT size:28
+HT Length: 159, HT size:28
+HT Length: 160, HT size:28
+HT Length: 161, HT size:17
+HT Length: 162, HT size:27
+HT Length: 163, HT size:26
+HT Length: 164, HT size:30
+HT Length: 165, HT size:28
+HT Length: 166, HT size:26
+HT Length: 167, HT size:19
+HT Length: 168, HT size:13
+HT Length: 169, HT size:16
+HT Length: 170, HT size:21
+HT Length: 171, HT size:16
+HT Length: 172, HT size:15
+HT Length: 173, HT size:15
+HT Length: 174, HT size:13
+HT Length: 175, HT size:17
+HT Length: 176, HT size:14
+HT Length: 177, HT size:17
+HT Length: 178, HT size:22
+HT Length: 179, HT size:20
+HT Length: 180, HT size:10
+HT Length: 181, HT size:14
+HT Length: 182, HT size:10
+HT Length: 183, HT size:7
+HT Length: 184, HT size:11
+HT Length: 185, HT size:13
+HT Length: 186, HT size:11
+HT Length: 187, HT size:12
+HT Length: 188, HT size:16
+HT Length: 189, HT size:11
+HT Length: 190, HT size:4
+HT Length: 191, HT size:11
+HT Length: 192, HT size:9
+HT Length: 193, HT size:11
+HT Length: 194, HT size:6
+HT Length: 195, HT size:10
+HT Length: 196, HT size:11
+HT Length: 197, HT size:12
+HT Length: 198, HT size:11
+HT Length: 199, HT size:9
+HT Length: 200, HT size:12
+HT Length: 201, HT size:7
+HT Length: 202, HT size:8
+HT Length: 203, HT size:1
+HT Length: 204, HT size:3
+HT Length: 205, HT size:4
+HT Length: 206, HT size:11
+HT Length: 207, HT size:10
+HT Length: 208, HT size:8
+HT Length: 209, HT size:4
+HT Length: 210, HT size:6
+HT Length: 211, HT size:7
+HT Length: 212, HT size:8
+HT Length: 213, HT size:3
+HT Length: 214, HT size:5
+HT Length: 215, HT size:6
+HT Length: 216, HT size:9
+HT Length: 217, HT size:5
+HT Length: 218, HT size:4
+HT Length: 219, HT size:1
+HT Length: 220, HT size:4
+HT Length: 221, HT size:5
+HT Length: 222, HT size:6
+HT Length: 223, HT size:2
+HT Length: 224, HT size:2
+HT Length: 226, HT size:3
+HT Length: 227, HT size:5
+HT Length: 228, HT size:1
+HT Length: 229, HT size:4
+HT Length: 230, HT size:1
+HT Length: 231, HT size:3
+HT Length: 235, HT size:1
+HT Length: 236, HT size:1
+HT Length: 237, HT size:1
+HT Length: 238, HT size:1
+HT Length: 240, HT size:2
+HT Length: 241, HT size:1
+HT Length: 242, HT size:1
+HT Length: 243, HT size:1
+HT Length: 244, HT size:1
+HT Length: 245, HT size:1
+HT Length: 247, HT size:1
+HT Length: 248, HT size:3
+HT Length: 249, HT size:2
+Root: 18
+cost time = 1.39858, cycle/op = 378
+PAPI Result: 11135546, 6481121, 720290, 3820928, 
+BF Trie String: 25716 , 25716, 7766032, cost time = 4.40598, cycle/op = 1191
+PAPI Result: 155259250, 33424856, 47519679, 23039255, 
+BF Trie String: 25716 , 25716, 7766032, cost time = 4.36524, cycle/op = 1180
+PAPI Result: 155200461, 33050637, 47708244, 22903077, 
+BF Trie String: 25716 , 25716, 7766032, cost time = 4.37236, cycle/op = 1182
+PAPI Result: 155459964, 32780312, 47630734, 22761673, 
+dataset name: /home/fangzhou/datasets/reddit/users.csv
+dataset size: 25865742
+cost time = 15.1722, cycle/op = 1231
+PAPI Result: 258180183, 74771692, 128394691, 46353461, 
+Batched ART: 25865216, cost time = 5.23615, cycle/op = 425
+PAPI Result: 187102325, 68994613, 82128667, 41970500, 
+Hot Build: cost time = 17.9492, cycle/op = 1457
+PAPI Result: 112745365, 59199135, 42509718, 45738427, 
+Hot: 25865728, cost time = 9.78851, cycle/op = 794
+PAPI Result: 70580847, 24380304, 31840516, 15830463, 
+Hot: 25865728, cost time = 9.73114, cycle/op = 790
+PAPI Result: 70453483, 24554838, 31747525, 15878396, 
+Hot: 25865728, cost time = 9.78122, cycle/op = 794
+PAPI Result: 70672084, 24390476, 31884412, 15803433, 
+cost time = 13.7725, cycle/op = 1118
+PAPI Result: 251356863, 67785910, 120413145, 37988530, 
+1: 64 0KiB
+2: 4096 12KiB
+3: 139276 384KiB
+4: 764050 1536KiB
+5: 1584975 3072KiB
+6: 2108693 6144KiB
+7: 2117868 6144KiB
+8: 1865326 3072KiB
+9: 1495966 3072KiB
+10: 1108279 3072KiB
+11: 773378 1536KiB
+12: 517089 1536KiB
+13: 343881 768KiB
+14: 224551 384KiB
+15: 136277 384KiB
+16: 81120 192KiB
+17: 47491 96KiB
+18: 26491 48KiB
+19: 11696 24KiB
+HT Length: 0, HT size:1
+HT Length: 1, HT size:64
+HT Length: 2, HT size:4096
+HT Length: 3, HT size:136603
+HT Length: 4, HT size:712349
+HT Length: 5, HT size:1387955
+HT Length: 6, HT size:1726970
+HT Length: 7, HT size:1598473
+HT Length: 8, HT size:1302477
+HT Length: 9, HT size:973153
+HT Length: 10, HT size:682459
+HT Length: 11, HT size:456997
+HT Length: 12, HT size:299114
+HT Length: 13, HT size:197304
+HT Length: 14, HT size:129057
+HT Length: 15, HT size:77537
+HT Length: 16, HT size:46576
+HT Length: 17, HT size:28614
+HT Length: 18, HT size:18716
+HT Length: 19, HT size:11696
+Root: 7
+cost time = 1.97236, cycle/op = 160
+PAPI Result: 30296482, 13637386, 6800263, 8801949, 
+BF Trie String: 51738 , 51738, 25865728, cost time = 10.0785, cycle/op = 818
+PAPI Result: 350584892, 65400316, 98819045, 44361836, 
+BF Trie String: 51738 , 51738, 25865728, cost time = 9.99545, cycle/op = 811
+PAPI Result: 351053637, 64407442, 98874989, 44007457, 
+BF Trie String: 51738 , 51738, 25865728, cost time = 9.93447, cycle/op = 806
+PAPI Result: 351287705, 64288043, 99442610, 43926831, 
+PAPI Result: 260709876, 67702412, 120374452, 38257532, 
+Art: 25865728, cost time = 14.4732, cycle/op = 1175
+PAPI Result: 287921916, 84186724, 101807130, 51858562, 
+cost time = 16.4347, cycle/op = 1334
+PAPI Result: 298333730, 64556368, 124669238, 41327753, 
+1: 64 0KiB
+2: 4096 12KiB
+3: 139276 384KiB
+4: 764050 1536KiB
+5: 1584975 3072KiB
+6: 2108693 6144KiB
+7: 2117868 6144KiB
+8: 1865326 3072KiB
+9: 1495966 3072KiB
+10: 1108279 3072KiB
+11: 773378 1536KiB
+12: 517089 1536KiB
+13: 343881 768KiB
+14: 224551 384KiB
+15: 136277 384KiB
+16: 81120 192KiB
+17: 47491 96KiB
+18: 26491 48KiB
+19: 11696 24KiB
+HT Length: 0, HT size:1
+HT Length: 1, HT size:64
+HT Length: 2, HT size:4096
+HT Length: 3, HT size:136603
+HT Length: 4, HT size:712349
+HT Length: 5, HT size:1387955
+HT Length: 6, HT size:1726970
+HT Length: 7, HT size:1598473
+HT Length: 8, HT size:1302477
+HT Length: 9, HT size:973153
+HT Length: 10, HT size:682459
+HT Length: 11, HT size:456997
+HT Length: 12, HT size:299114
+HT Length: 13, HT size:197304
+HT Length: 14, HT size:129057
+HT Length: 15, HT size:77537
+HT Length: 16, HT size:46576
+HT Length: 17, HT size:28614
+HT Length: 18, HT size:18716
+HT Length: 19, HT size:11696
+Root: 7
+cost time = 2.082, cycle/op = 169
+PAPI Result: 34678710, 13615768, 6664062, 8903690, 
+Stat BF Trie Batched String: 214, 72, 0, 4
+BF Trie Batched String: 65789 , 65789, 25865216, cost time = 3.69194, cycle/op = 299
+PAPI Result: 67177125, 26874246, 19127896, 22711509, 
+Stat BF Trie Batched String: 214, 71, 0, 4
+BF Trie Batched String: 65789 , 65789, 25865216, cost time = 3.70207, cycle/op = 300
+PAPI Result: 67264438, 26734476, 19261885, 22688338, 
+Stat BF Trie Batched String: 213, 71, 0, 4
+BF Trie Batched String: 65789 , 65789, 25865216, cost time = 3.67426, cycle/op = 298
+PAPI Result: 67224732, 26710189, 19249877, 22645713, 

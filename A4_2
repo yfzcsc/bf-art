@@ -1,0 +1,768 @@
+Read All datasets OK.
+dataset name: data/osm_cellids_200M_uint64
+PAPI Result: 1323703684, 703492609, 254737388, 518010947, 
+Art: 200000000, cost time = 32.5989, cycle/op = 342
+PAPI Result: 1326209045, 747348249, 266832791, 624924370, 
+cost time = 69.7296, cycle/op = 732
+PAPI Result: 1328904853, 706675101, 258614283, 522096727, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 129
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 32768
+BF Size: 32 KiB
+Total Size: 32 KiB
+3: 8388608
+BF Size: 8192 KiB
+Total Size: 8192 KiB
+4: 190970622
+BF Size: 186494 KiB
+Total Size: 186494 KiB
+5: 17745776
+BF Size: 17329 KiB
+Total Size: 17329 KiB
+6: 73068
+BF Size: 71 KiB
+Total Size: 71 KiB
+7: 282
+BF Size: 0 KiB
+Total Size: 0 KiB
+8: 4
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:217177733
+cost time = 66.1809, cycle/op = 694
+PAPI Result: 921131357, 537792406, 185199476, 433605976, 
+BF Trie Batched: 11845596 , 11845600, 200000000, cost time = 22.5818, cycle/op = 237
+PAPI Result: 994679491, 715509685, 85346990, 472751393, 
+dataset name: data/osm_cellids_400M_uint64
+PAPI Result: 3605855374, 2356307472, 547836041, 1771411912, 
+Art: 400000000, cost time = 71.2622, cycle/op = 374
+PAPI Result: 2738772738, 1621234966, 354506841, 1024053771, 
+cost time = 160.445, cycle/op = 842
+PAPI Result: 3608872183, 2299484337, 571365094, 1754147207, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 129
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 32768
+BF Size: 32 KiB
+Total Size: 32 KiB
+3: 8388608
+BF Size: 8192 KiB
+Total Size: 8192 KiB
+4: 364955668
+BF Size: 356402 KiB
+Total Size: 356402 KiB
+5: 67833527
+BF Size: 66243 KiB
+Total Size: 66243 KiB
+6: 290573
+BF Size: 283 KiB
+Total Size: 283 KiB
+7: 1171
+BF Size: 1 KiB
+Total Size: 1 KiB
+8: 10
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:441381017
+cost time = 146.169, cycle/op = 767
+PAPI Result: 1878332478, 1304682834, 244503387, 1010576555, 
+BF Trie Batched: 22714298 , 22714308, 400000000, cost time = 49.8814, cycle/op = 261
+PAPI Result: 2094830029, 1654620453, 112939653, 1035588870, 
+dataset name: data/osm_cellids_800M_uint64
+PAPI Result: 6518298911, 4020267188, 1106077657, 2897079464, 
+Art: 800000000, cost time = 125.498, cycle/op = 329
+PAPI Result: 4901775595, 2789782035, 724952296, 1701138640, 
+cost time = 301.423, cycle/op = 791
+PAPI Result: 6548659816, 4029278228, 1113134669, 2903849154, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 129
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 32768
+BF Size: 32 KiB
+Total Size: 32 KiB
+3: 8388608
+BF Size: 8192 KiB
+Total Size: 8192 KiB
+4: 667892209
+BF Size: 652238 KiB
+Total Size: 652238 KiB
+5: 248228314
+BF Size: 242410 KiB
+Total Size: 242410 KiB
+6: 1161622
+BF Size: 1134 KiB
+Total Size: 1134 KiB
+7: 4614
+BF Size: 4 KiB
+Total Size: 4 KiB
+8: 53
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:925304981
+cost time = 321.292, cycle/op = 843
+PAPI Result: 3985900688, 3163311090, 289103733, 2314578074, 
+BF Trie Batched: 41951984 , 41952037, 800000000, cost time = 103.424, cycle/op = 271
+PAPI Result: 4642982173, 3725319821, 260557092, 2061630500, 
+dataset name: data/books_200M_uint64
+PAPI Result: 1096545557, 415426519, 338195251, 346288076, 
+Art: 200000000, cost time = 31.8987, cycle/op = 334
+PAPI Result: 1113196600, 450066494, 208621450, 284645085, 
+cost time = 68.7411, cycle/op = 721
+PAPI Result: 1096701153, 411586733, 345113565, 343537689, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 4128012
+BF Size: 4031 KiB
+Total Size: 4031 KiB
+4: 64811608
+BF Size: 63292 KiB
+Total Size: 63292 KiB
+5: 163668303
+BF Size: 159832 KiB
+Total Size: 159832 KiB
+6: 3973305
+BF Size: 3880 KiB
+Total Size: 3880 KiB
+7: 15929
+BF Size: 15 KiB
+Total Size: 15 KiB
+8: 50
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:236616438
+cost time = 79.5836, cycle/op = 835
+PAPI Result: 978136118, 541088251, 226217204, 429032154, 
+BF Trie Batched: 7279767 , 7279817, 200000000, cost time = 23.612, cycle/op = 247
+PAPI Result: 1120411032, 779388042, 65205034, 533962273, 
+dataset name: data/books_400M_uint64
+PAPI Result: 2650427747, 1244350654, 643551281, 956874737, 
+Art: 400000000, cost time = 78.4069, cycle/op = 411
+PAPI Result: 2692887085, 1343904630, 394034464, 823827894, 
+cost time = 156.716, cycle/op = 822
+PAPI Result: 2652236777, 1223210900, 659055869, 949717934, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 5009247
+BF Size: 4891 KiB
+Total Size: 4891 KiB
+4: 79843583
+BF Size: 77972 KiB
+Total Size: 77972 KiB
+5: 347558449
+BF Size: 339412 KiB
+Total Size: 339412 KiB
+6: 21749134
+BF Size: 21239 KiB
+Total Size: 21239 KiB
+7: 88721
+BF Size: 86 KiB
+Total Size: 86 KiB
+8: 332
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:454230136
+cost time = 150.681, cycle/op = 791
+PAPI Result: 1921133946, 1307302360, 267845994, 1019648399, 
+BF Trie Batched: 13771470 , 13771802, 400000000, cost time = 48.8907, cycle/op = 256
+PAPI Result: 2311596791, 1699038727, 107494080, 1050342151, 
+dataset name: data/books_600M_uint64
+PAPI Result: 4048546877, 1914534871, 954727109, 1399150943, 
+Art: 600000000, cost time = 120.031, cycle/op = 420
+PAPI Result: 4152655205, 2114517128, 577879735, 1192973352, 
+cost time = 242.748, cycle/op = 849
+PAPI Result: 4053973916, 1911665529, 965973123, 1398925465, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 8254465
+BF Size: 8061 KiB
+Total Size: 8061 KiB
+4: 138458421
+BF Size: 135213 KiB
+Total Size: 135213 KiB
+5: 513876405
+BF Size: 501832 KiB
+Total Size: 501832 KiB
+6: 27343603
+BF Size: 26702 KiB
+Total Size: 26702 KiB
+7: 110120
+BF Size: 107 KiB
+Total Size: 107 KiB
+8: 518
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:687977972
+cost time = 235.638, cycle/op = 824
+PAPI Result: 2944811089, 2169059209, 302557664, 1668810884, 
+BF Trie Batched: 20971008 , 20971526, 600000000, cost time = 74.7671, cycle/op = 261
+PAPI Result: 3465397864, 2647060336, 141484562, 1647926883, 
+dataset name: data/books_800M_uint64
+PAPI Result: 5907197286, 3017457024, 1271491680, 2205813206, 
+Art: 800000000, cost time = 163.975, cycle/op = 430
+PAPI Result: 5830479596, 3080144189, 808555545, 1823987320, 
+cost time = 341.834, cycle/op = 897
+PAPI Result: 5913458040, 3053912467, 1282104974, 2222598747, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 8980004
+BF Size: 8769 KiB
+Total Size: 8769 KiB
+4: 153585709
+BF Size: 149986 KiB
+Total Size: 149986 KiB
+5: 694732309
+BF Size: 678449 KiB
+Total Size: 678449 KiB
+6: 50886061
+BF Size: 49693 KiB
+Total Size: 49693 KiB
+7: 209037
+BF Size: 204 KiB
+Total Size: 204 KiB
+8: 944
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:908279394
+cost time = 317.876, cycle/op = 834
+PAPI Result: 4041103838, 3065730691, 329170179, 2271444740, 
+BF Trie Batched: 27477749 , 27478693, 800000000, cost time = 110.452, cycle/op = 289
+PAPI Result: 4858431405, 3930563741, 63938550, 2257607083, 
+dataset name: data/fb_200M_uint64
+PAPI Result: 1021990050, 424436267, 262538343, 353648353, 
+Art: 200000000, cost time = 30.5343, cycle/op = 320
+PAPI Result: 1140337284, 548407766, 269974079, 452120658, 
+cost time = 60.9691, cycle/op = 640
+PAPI Result: 1025394772, 422241462, 265853592, 355787636, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 16777107
+BF Size: 16383 KiB
+Total Size: 16383 KiB
+4: 195661644
+BF Size: 191075 KiB
+Total Size: 191075 KiB
+5: 8614651
+BF Size: 8412 KiB
+Total Size: 8412 KiB
+6: 2
+BF Size: 0 KiB
+Total Size: 0 KiB
+7: 5
+BF Size: 0 KiB
+Total Size: 0 KiB
+8: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:221119170
+cost time = 69.6957, cycle/op = 731
+PAPI Result: 933961245, 547886348, 181626550, 445052572, 
+BF Trie Batched: 6023735 , 6023735, 200000000, cost time = 21.9304, cycle/op = 230
+PAPI Result: 940000660, 671963836, 78313170, 456282842, 
+dataset name: data/lognormal_200M_uint64
+PAPI Result: 1077231663, 425060973, 253550298, 352534340, 
+Art: 200000000, cost time = 30.9829, cycle/op = 325
+PAPI Result: 1175059888, 551503296, 267791646, 451689394, 
+cost time = 63.6653, cycle/op = 668
+PAPI Result: 1080447820, 425053403, 256702340, 356567106, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 16777110
+BF Size: 16383 KiB
+Total Size: 16383 KiB
+4: 195412980
+BF Size: 190833 KiB
+Total Size: 190833 KiB
+5: 9082339
+BF Size: 8869 KiB
+Total Size: 8869 KiB
+6: 36486
+BF Size: 35 KiB
+Total Size: 35 KiB
+7: 110
+BF Size: 0 KiB
+Total Size: 0 KiB
+8: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:221357227
+cost time = 75.3798, cycle/op = 791
+PAPI Result: 1007532441, 556275830, 179210812, 447952136, 
+BF Trie Batched: 12114759 , 12114759, 200000000, cost time = 24.3959, cycle/op = 256
+PAPI Result: 1107844143, 708912656, 82928829, 462428580, 
+dataset name: data/uniform_sparse_200M_uint64
+PAPI Result: 1079682793, 424551348, 249036739, 351056878, 
+Art: 200000000, cost time = 30.9542, cycle/op = 325
+PAPI Result: 1179934751, 546862237, 270872480, 447989187, 
+cost time = 65.4806, cycle/op = 687
+PAPI Result: 1077123086, 437802642, 242678818, 365206801, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 16777093
+BF Size: 16383 KiB
+Total Size: 16383 KiB
+4: 195414693
+BF Size: 190834 KiB
+Total Size: 190834 KiB
+5: 9079140
+BF Size: 8866 KiB
+Total Size: 8866 KiB
+6: 36045
+BF Size: 35 KiB
+Total Size: 35 KiB
+7: 124
+BF Size: 0 KiB
+Total Size: 0 KiB
+8: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:221355566
+cost time = 86.2056, cycle/op = 905
+PAPI Result: 1214054577, 573721182, 173315530, 450923203, 
+BF Trie Batched: 12103849 , 12103849, 200000000, cost time = 26.075, cycle/op = 273
+PAPI Result: 1258717932, 714169404, 81419943, 466247320, 
+dataset name: data/uniform_dense_200M_uint64
+PAPI Result: 426187999, 50778852, 359537801, 49400525, 
+Art: 199999999, cost time = 11.5263, cycle/op = 121
+PAPI Result: 494231920, 139667439, 341651786, 142203447, 
+cost time = 20.0411, cycle/op = 210
+PAPI Result: 423496679, 50570921, 356690368, 49185017, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 16777216
+BF Size: 16384 KiB
+Total Size: 16384 KiB
+4: 199999999
+BF Size: 195312 KiB
+Total Size: 195312 KiB
+5: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+6: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+7: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+8: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:216843008
+cost time = 106.792, cycle/op = 1121
+PAPI Result: 1201628586, 574966492, 164576845, 457088630, 
+BF Trie Batched: 0 , 0, 199999999, cost time = 27.1223, cycle/op = 284
+PAPI Result: 993070351, 696895722, 8745149, 472578492, 
+dataset name: data/normal_200M_uint64
+PAPI Result: 1405767403, 858836881, 277628578, 674115626, 
+Art: 200000000, cost time = 38.5554, cycle/op = 404
+PAPI Result: 1258674262, 753564170, 185219576, 531043842, 
+cost time = 82.6078, cycle/op = 867
+PAPI Result: 1413883833, 894447428, 266079264, 694020851, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 5
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 525
+BF Size: 0 KiB
+Total Size: 0 KiB
+3: 66286
+BF Size: 64 KiB
+Total Size: 64 KiB
+4: 8593380
+BF Size: 8392 KiB
+Total Size: 8392 KiB
+5: 188661547
+BF Size: 184239 KiB
+Total Size: 184239 KiB
+6: 21752647
+BF Size: 21242 KiB
+Total Size: 21242 KiB
+7: 90161
+BF Size: 88 KiB
+Total Size: 88 KiB
+8: 412
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:219125073
+cost time = 80.0787, cycle/op = 840
+PAPI Result: 928591385, 624333360, 141337086, 481618686, 
+BF Trie Batched: 6295716 , 6296128, 200000000, cost time = 24.3943, cycle/op = 256
+PAPI Result: 1133685038, 759256624, 68921217, 518602679, 
+dataset name: data/wiki_ts_200M_uint64
+PAPI Result: 246507489, 55832667, 132765207, 34857018, 
+Art: 90437012, cost time = 13.1798, cycle/op = 138
+PAPI Result: 292533814, 124062479, 136149197, 102051523, 
+cost time = 17.9136, cycle/op = 188
+PAPI Result: 247906543, 57334294, 131209992, 35236689, 
+0: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+1: 256
+BF Size: 0 KiB
+Total Size: 0 KiB
+2: 65536
+BF Size: 64 KiB
+Total Size: 64 KiB
+3: 16777008
+BF Size: 16383 KiB
+Total Size: 16383 KiB
+4: 90428676
+BF Size: 88309 KiB
+Total Size: 88309 KiB
+5: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+6: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+7: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+8: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+9: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+10: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+11: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+12: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+13: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+14: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+15: 0
+BF Size: 0 KiB
+Total Size: 0 KiB
+HT size:107271477
+cost time = 33.8774, cycle/op = 355
+PAPI Result: 408024501, 245980785, 113930099, 187508092, 
+BF Trie Batched: 747 , 747, 90437012, cost time = 16.4865, cycle/op = 173
+PAPI Result: 316216626, 280805938, 16535635, 227937303, 

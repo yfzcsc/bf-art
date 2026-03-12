@@ -1,0 +1,4 @@
+perf.cpp:858:9: warning: loop not vectorized: the optimizer was unable to perform the requested transformation; the transformation might be disabled or specified as part of an unsupported transformation ordering [-Wpass-failed=transform-warning]
+        for (int k = 0; k < 16; k++) {
+        ^
+1 warning generated.

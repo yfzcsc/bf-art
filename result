@@ -1,0 +1,32 @@
+: /home/fangzhou/datasets/reddit/users.csv
+Art: 1137	BF Trie Batched String: 334	BF Trie String: 712	Hot: 807	
+: /home/fangzhou/tmp/dblp.xml
+Art: 1436	BF Trie Batched String: 516	BF Trie String: 1134	Hot: 741	
+: /home/fangzhou/tmp/enwiki-20251001-all-titles
+Art: 209	BF Trie Batched String: 329	BF Trie String: 560	Hot: 307	
+: data/books_200M_uint64
+Art: 268	BF Trie: 536	BF Trie Batched: 243	
+: data/books_400M_uint64
+Art: 374	BF Trie: 640	BF Trie Batched: 302	
+: data/books_600M_uint64
+Art: 405	BF Trie: 758	BF Trie Batched: 427	
+: data/books_800M_uint64
+Art: 451	BF Trie: 685	BF Trie Batched: 322	
+: data/fb_200M_uint64
+Art: 273	BF Trie: 526	BF Trie Batched: 234	
+: data/lognormal_200M_uint64
+Art: 300	BF Trie: 528	BF Trie Batched: 232	
+: data/normal_200M_uint64
+Art: 822	BF Trie: 541	BF Trie Batched: 235	
+: data/osm_cellids_200M_uint64
+Art: 270	BF Trie: 462	BF Trie Batched: 199	
+: data/osm_cellids_400M_uint64
+Art: 281	BF Trie: 498	BF Trie Batched: 246	
+: data/osm_cellids_800M_uint64
+Art: 297	BF Trie: 524	BF Trie Batched: 248	
+: data/uniform_dense_200M_uint64
+Art: 260	BF Trie: 472	BF Trie Batched: 203	
+: data/uniform_sparse_200M_uint64
+Art: 299	BF Trie: 530	BF Trie Batched: 232	
+: data/wiki_ts_200M_uint64
+Art: 242	BF Trie: 503	BF Trie Batched: 200	

@@ -1,0 +1,79 @@
+Read All datasets OK.
+dataset name: data/osm_cellids_200M_uint64
+dataset size: 200000000
+cost time = 43.9184, cycle/op = 461
+PAPI Result: 1045798801, 630425473, 219016363, 377748222, 
+Batched ART: 199999488, cost time = 13.4032, cycle/op = 140
+PAPI Result: 589464021, 414235066, 172019347, 401762569, 
+dataset name: data/osm_cellids_400M_uint64
+dataset size: 400000000
+cost time = 106.197, cycle/op = 557
+PAPI Result: 2922021317, 2070659963, 421784980, 1403269825, 
+Batched ART: 400000000, cost time = 30.525, cycle/op = 160
+PAPI Result: 1326697657, 913007427, 307452892, 800017885, 
+dataset name: data/osm_cellids_800M_uint64
+dataset size: 800000000
+cost time = 248.856, cycle/op = 653
+PAPI Result: 5963078337, 3895180846, 931512226, 2605374678, 
+Batched ART: 800000000, cost time = 67.5126, cycle/op = 177
+PAPI Result: 2754356359, 1676822605, 492944436, 1260389708, 
+dataset name: data/books_200M_uint64
+dataset size: 200000000
+cost time = 51.976, cycle/op = 545
+PAPI Result: 967384662, 516270137, 252919090, 325721420, 
+Batched ART: 199999488, cost time = 15.3685, cycle/op = 161
+PAPI Result: 502108995, 287055462, 157411207, 261090214, 
+dataset name: data/books_400M_uint64
+dataset size: 400000000
+cost time = 116.584, cycle/op = 612
+PAPI Result: 2463747496, 1373743338, 422619658, 764957067, 
+Batched ART: 400000000, cost time = 36.2358, cycle/op = 190
+PAPI Result: 1548800197, 927330829, 308496635, 758736703, 
+dataset name: data/books_600M_uint64
+dataset size: 600000000
+cost time = 184.055, cycle/op = 644
+PAPI Result: 3686219691, 2154417456, 631634197, 1187615523, 
+Batched ART: 599999488, cost time = 55.7733, cycle/op = 195
+PAPI Result: 2346921759, 1449434894, 487474817, 1119727622, 
+dataset name: data/books_800M_uint64
+dataset size: 800000000
+cost time = 257.226, cycle/op = 675
+PAPI Result: 5489205096, 3472709223, 802935166, 1854248846, 
+Batched ART: 800000000, cost time = 76.6088, cycle/op = 201
+PAPI Result: 3310835398, 2237184594, 641968245, 1654242932, 
+dataset name: data/fb_200M_uint64
+dataset size: 200000000
+cost time = 47.6309, cycle/op = 500
+PAPI Result: 866085182, 449514761, 230408921, 299590719, 
+Batched ART: 199999488, cost time = 15.3292, cycle/op = 160
+PAPI Result: 529287795, 342382032, 105582209, 329411117, 
+dataset name: data/lognormal_200M_uint64
+dataset size: 200000000
+cost time = 56.8837, cycle/op = 597
+PAPI Result: 1097229823, 461889450, 246364627, 313586483, 
+Batched ART: 199999488, cost time = 17.0686, cycle/op = 179
+PAPI Result: 702752582, 359382898, 124161513, 340931452, 
+dataset name: data/uniform_sparse_200M_uint64
+dataset size: 200000000
+cost time = 58.6091, cycle/op = 615
+PAPI Result: 1127411318, 472709430, 250222967, 311045466, 
+Batched ART: 199999488, cost time = 15.9889, cycle/op = 167
+PAPI Result: 714938748, 362220120, 126549281, 338858160, 
+dataset name: data/uniform_dense_200M_uint64
+dataset size: 199999999
+cost time = 55.2087, cycle/op = 579
+PAPI Result: 1100544924, 440588271, 237494145, 283897739, 
+Batched ART: 199999488, cost time = 14.5641, cycle/op = 152
+PAPI Result: 661561508, 319636289, 120579364, 308640150, 
+dataset name: data/normal_200M_uint64
+dataset size: 200000000
+cost time = 65.5819, cycle/op = 688
+PAPI Result: 1537231738, 951397735, 189952153, 555144312, 
+Batched ART: 199999488, cost time = 17.9984, cycle/op = 188
+PAPI Result: 815690052, 491082137, 115501511, 426351853, 
+dataset name: data/wiki_ts_200M_uint64
+dataset size: 90437012
+cost time = 24.6462, cycle/op = 572
+PAPI Result: 435450280, 198784153, 116247643, 129741076, 
+Batched ART: 90436608, cost time = 6.22042, cycle/op = 144
+PAPI Result: 230627261, 121657866, 44090191, 115787933, 
